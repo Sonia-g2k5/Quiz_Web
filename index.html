@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KCET Learning</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">KCET Learning</div>
+  <nav>
+    <a href="#" id="navHome">Home</a>
+    <a href="#" id="navQuiz">Quiz</a>
+    <a href="#" id="navResult">Results</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="page hero">
+  <div class="hero-content">
+    <h1>Practice with KCET</h1>
+    <p>KCET Technical Quiz Platform with Instant Evaluation</p>
+    <button id="startTest">Start Quiz</button>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="page quiz-section">
+  <div class="quiz-card">
+    <h3 id="question"></h3>
+    <div id="options"></div>
+
+    <div class="quiz-controls">
+      <button id="prevBtn">Previous</button>
+      <button id="nextBtn">Next</button>
+      <button id="submitBtn" disabled>Submit Test</button>
+
+    </div>
+  </div>
+</section>
+
+<button id="submitBtn" disabled>Submit Test</button>
+
+
+<!-- RESULT -->
+<section id="summary" class="page result-section">
+  <div class="result-card">
+    <h2>Exam Summary</h2>
+    <p id="finalScore"></p>
+    <div id="detailSummary"></div>
+    <button id="retakeBtn">Retake Quiz</button>
+  </div>
+</section>
+
+<script src="java.js"></script>
+</body>
+</html>
